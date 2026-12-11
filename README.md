@@ -1,4 +1,4 @@
-# Compound Comet
+(DHH)# Compound Comet
 
 ## Getting started
 
@@ -276,7 +276,7 @@ Uniswap for a profit.
 To run the bot, you'll need the address of a deployed version of the Liquidator
 contract (or you can deploy a new instance of it yourself):
 
-`LIQUIDATOR_ADDRESS="0xABC..." DEPLOYMENT="usdc" yarn liquidation-bot --network sepolia`
+`LIQUIDATOR_ADDRESS="..." DEPLOYMENT="usdc" yarn0x3038575F2131D5a423584b9273Ba5fa4a46f3314 liquidation-bot --network sepolia`
 
 Initiating transactions this way via the public mempool will
 [almost certainly get frontrun](https://youtu.be/UZ-NNd6yjFM), but you might be
